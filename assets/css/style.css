@@ -22,7 +22,9 @@ h3 { font-size:1.1rem; }
 p { margin:0 0 1.2em; }
 .kicker,.eyebrow { margin:0 0 1rem; color:var(--accent); font:700 .73rem var(--sans); letter-spacing:.12em; text-transform:uppercase; }
 .lede { max-width:610px; margin:1.3rem 0 0; color:#46443f; font-size:clamp(1.18rem,3vw,1.42rem); line-height:1.55; }
-.hero { padding-bottom:4.5rem; }
+.hero { display:flow-root; padding-bottom:4.5rem; }
+.hero h1 { margin-bottom:1.5rem; }
+.portrait { float:right; width:38%; height:auto; margin:.35rem 0 1rem 2rem; }
 .home-section { padding:2.7rem 0; border-top:1px solid var(--line); }
 .section-heading { display:flex; align-items:baseline; justify-content:space-between; gap:1rem; margin-bottom:1.6rem; }
 .section-heading h2 { margin:0; }
@@ -62,6 +64,7 @@ footer { display:flex; justify-content:space-between; padding:1.6rem 0 2.5rem; c
   .site-header nav { margin-top:1rem; gap:.45rem 1rem; }
   main { padding:3.2rem 0 4rem; }
   .hero { padding-bottom:3.2rem; }
+  .portrait { display:block; float:none; width:min(100%, 16rem); margin:0 auto 1.5rem; }
   .item-list li { grid-template-columns:1fr; gap:.45rem; }
   .compact-grid { grid-template-columns:1fr; }
 }
