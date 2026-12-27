@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Beeminder
-intro: Published 27 December 2026
+published_on: "2026-12-27"
 permalink: /beeminder/
 ---
 You can use [Beeminder](https://www.beeminder.com/) to set a goal like running 30 km a week, and then if you don’t achieve the goal, you get charged money. It’s not for everyone, but I've found it to be extremely effective, and there are lots of interesting things about it on [the Beeminder blog](https://blog.beeminder.com/). I’m putting some of my goals here to keep myself accountable for them.

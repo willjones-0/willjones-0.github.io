@@ -3,6 +3,19 @@ layout: default
 ---
 <header class="page-header">
   <h1>{{ page.title }}</h1>
+  {% if page.published_on %}
+    {% assign day = page.published_on | date: "%-d" %}
+    {% assign last_digit = day | modulo: 10 %}
+    {% assign suffix = "th" %}
+    {% unless day == "11" or day == "12" or day == "13" %}
+      {% case last_digit %}
+        {% when 1 %}{% assign suffix = "st" %}
+        {% when 2 %}{% assign suffix = "nd" %}
+        {% when 3 %}{% assign suffix = "rd" %}
+      {% endcase %}
+    {% endunless %}
+    <time class="publication-date" datetime="{{ page.published_on }}">{{ day }}{{ suffix }} {{ page.published_on | date: "%b %Y" }}</time>
+  {% endif %}
   {% if page.intro %}<p class="lede">{{ page.intro }}</p>{% endif %}
 </header>
 {{ content }}
