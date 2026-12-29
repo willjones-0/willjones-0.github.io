@@ -10,7 +10,7 @@ You can use [Beeminder](https://www.beeminder.com/) to set a goal like running 3
 
 I commit to posting one longform article on [my Substack](https://williamjones855708.substack.com/) every week.
 
-<a href="https://www.beeminder.com/williamj/postwriting"><img src="https://www.beeminder.com/williamj/postwriting.png" alt="Substack writing progress on Beeminder" width="696" height="453" loading="lazy" referrerpolicy="no-referrer" style="display:block;max-width:100%;height:auto;margin:0 auto 2.5rem"></a>
+<a href="https://www.beeminder.com/williamj/writing"><img src="https://www.beeminder.com/williamj/writing.png" alt="Substack writing progress on Beeminder" width="696" height="453" loading="lazy" referrerpolicy="no-referrer" style="display:block;max-width:100%;height:auto;margin:0 auto 2.5rem"></a>
 
 ## Running
 
