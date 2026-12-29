@@ -10,7 +10,9 @@ permalink: /beeminder/
 
 The main limitation to Beeminder working better is that it relies on you to be honest about how much you're doing. That can partially be fixed by making the data input automatic, and I'm using automatic data input for running, duolingo and writing, but an even better way to hold yourself accountable is to post publicly about what you intend to do. Here are the graphs for all of my goals and some information about each of them
 
-## Post writing
+## Writing
+
+I want to do more writing, because of its many benefits, but I'm very resistant to publishing.
 
 I commit to posting one longform article every week. You can find them [here](https://williamjones855708.substack.com/).
 
@@ -18,11 +20,15 @@ I commit to posting one longform article every week. You can find them [here](ht
 
 ## Running
 
+I've always liked running, it's great in loads of ways (see *Can't Hurt Me* and *Never Finished* by David Goggins, I've reread both of these multiple times and found them very inspiring), but I still have resistance to actually getting outside and going for a run.
+
 I commit to running 30 km every week.
 
 <a href="https://www.beeminder.com/williamj/running"><img src="https://www.beeminder.com/williamj/running.png" alt="Running progress on Beeminder" width="696" height="453" loading="lazy" referrerpolicy="no-referrer" style="display:block;max-width:100%;height:auto;margin:0 auto 2.5rem"></a>
 
 ## Duolingo
+
+I'm learning Mandarin Chinese and French.
 
 I commit to doing 2000 points of Chinese Duolingo and 1000 points of French Duolingo every day.
 
@@ -35,6 +41,8 @@ I commit to doing 2000 points of Chinese Duolingo and 1000 points of French Duol
 <a href="https://www.beeminder.com/williamj/frenchduolingo"><img src="https://www.beeminder.com/williamj/frenchduolingo.png" alt="French Duolingo progress on Beeminder" width="696" height="453" loading="lazy" referrerpolicy="no-referrer" style="display:block;max-width:100%;height:auto;margin:0 auto 2.5rem"></a>
 
 ## Saxophone
+
+I play the saxophone which is completely worthwhile, but practicing enough is very difficult.
 
 I commit to practicing the saxophone for half an hour every day.
 
