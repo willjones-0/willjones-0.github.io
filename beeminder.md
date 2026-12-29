@@ -1,11 +1,14 @@
 ---
 layout: default
+hide_nav_divider: true
 title: Beeminder
 permalink: /beeminder/
 ---
 <h1 style="font-size:clamp(2.3rem,7vw,4rem);margin-bottom:1.5rem">{{ page.title }}</h1>
 
-You can use [Beeminder](https://www.beeminder.com/) to set a goal like running 30 km a week, and then if you don’t achieve the goal, you get charged money. It’s not for everyone, but I've found it to be extremely effective, and there are lots of interesting things about it on [the Beeminder blog](https://blog.beeminder.com/). I’m putting some of my goals here to keep myself accountable for them.
+[Beeminder](https://www.beeminder.com/) is a way to get yourself to do things. You set a goal like running 30 km a week, and then if you don't achieve the goal, you get charged money. It's not for everyone, but I’ve found it to be extremely effective, and there are lots of interesting things about it on [the Beeminder blog](https://blog.beeminder.com/).
+
+The main limitation to Beeminder working better is that it relies on you to be honest about how much you're doing. That can partially be fixed by making the data input automatic, and I'm using automatic data input for running, duolingo and writing, but an even better way to hold yourself accountable is to post publicly about what you intend to do. Here are the graphs for all of my goals and some information about each of them
 
 ## Post writing
 
@@ -41,10 +44,4 @@ I commit to practicing the saxophone for half an hour every day.
 
 <p class="publication-date">First published <time datetime="2026-12-27">27th Dec 2026</time>.</p>
 
-<details id="changelog">
-  <summary style="cursor:pointer;font-family:var(--sans)">Changelog</summary>
-  <ul>
-    <li><time datetime="2026-12-29">29th Dec 2026</time> — Fixed the writing graph and updated the link to my Substack.</li>
-    <li><time datetime="2026-12-27">27th Dec 2026</time> — First published.</li>
-  </ul>
-</details>
+{% include beeminder-history.html %}

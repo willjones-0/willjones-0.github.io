@@ -142,3 +142,15 @@ footer { display:flex; justify-content:space-between; padding:1.6rem 0 2.5rem; c
 
   .sidenote p { display: inline; margin: 0; }
 }
+
+.goal-history summary { cursor:pointer; font:600 1.05rem/1.5 var(--sans); }
+.goal-history summary:hover { color:var(--accent); }
+.goal-history .history-note,.goal-history time { display:block; margin:1rem 0 .5rem; color:var(--muted); font:500 .9rem/1.55 var(--sans); }
+.goal-history ol { padding-left:1.5rem; }
+.goal-history li { margin:2rem 0; }
+.goal-history li p { margin-bottom:.7rem; }
+.goal-history li > a,.goal-history .source-copy summary { font:500 .9rem/1.6 var(--sans); }
+.goal-history .source-copy { margin:.8rem 0; }
+.goal-history pre { white-space:pre-wrap; overflow-wrap:anywhere; font-size:.85rem; padding:1rem; background:#f2f0eb; }
+.version-copy { border-left:2px solid var(--line); padding-left:1.2rem; margin:1rem 0; }
+.version-copy h3,.version-copy h4,.version-copy h5 { margin:1rem 0 .4rem; font-family:var(--sans); }
