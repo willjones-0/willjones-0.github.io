@@ -1,14 +1,13 @@
 ---
 layout: page
 title: Beeminder
-published_on: "2026-12-27"
 permalink: /beeminder/
 ---
 You can use [Beeminder](https://www.beeminder.com/) to set a goal like running 30 km a week, and then if you don’t achieve the goal, you get charged money. It’s not for everyone, but I've found it to be extremely effective, and there are lots of interesting things about it on [the Beeminder blog](https://blog.beeminder.com/). I’m putting some of my goals here to keep myself accountable for them.
 
 ## Post writing
 
-I commit to posting one longform article on [my Substack](https://williamjones855708.substack.com/) every week.
+I commit to posting one longform article every week. You can find them [here](https://williamjones855708.substack.com/).
 
 <a href="https://www.beeminder.com/williamj/writing"><img src="https://www.beeminder.com/williamj/writing.png" alt="Substack writing progress on Beeminder" width="696" height="453" loading="lazy" referrerpolicy="no-referrer" style="display:block;max-width:100%;height:auto;margin:0 auto 2.5rem"></a>
 
@@ -32,6 +31,18 @@ I commit to doing 2000 points of Chinese Duolingo and 1000 points of French Duol
 
 ## Saxophone
 
-I commit to practising the saxophone for half an hour every day.
+I commit to practicing the saxophone for half an hour every day.
 
 <a href="https://www.beeminder.com/williamj/saxophone"><img src="https://www.beeminder.com/williamj/saxophone.png" alt="Saxophone practice progress on Beeminder" width="696" height="453" loading="lazy" referrerpolicy="no-referrer" style="display:block;max-width:100%;height:auto;margin:0 auto 2.5rem"></a>
+
+<hr style="border:0;border-top:1px solid var(--line);margin:3rem 0 1.25rem">
+
+<p class="publication-date">First published <time datetime="2026-12-27">27th Dec 2026</time>.</p>
+
+<details id="changelog">
+  <summary style="cursor:pointer;font-family:var(--sans)">Changelog</summary>
+  <ul>
+    <li><time datetime="2026-12-29">29th Dec 2026</time> — Fixed the writing graph and updated the link to my Substack.</li>
+    <li><time datetime="2026-12-27">27th Dec 2026</time> — First published.</li>
+  </ul>
+</details>
