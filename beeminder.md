@@ -42,11 +42,19 @@ I commit to doing 2000 points of Chinese Duolingo and 1000 points of French Duol
 
 ## Saxophone
 
-I play the saxophone which is completely worthwhile, but practicing enough is very difficult.
+I play the saxophone, but find practicing enough very difficult.
 
 I commit to practicing the saxophone for half an hour every day.
 
 <a href="https://www.beeminder.com/williamj/saxophone"><img src="https://www.beeminder.com/williamj/saxophone.png" alt="Saxophone practice progress on Beeminder" width="696" height="453" loading="lazy" referrerpolicy="no-referrer" style="display:block;max-width:100%;height:auto;margin:0 auto 2.5rem"></a>
+
+## Anki
+
+I use [Anki](https://apps.ankiweb.net/), which is flashcard software which does spaced repetition. I first learned about it from [this essay](https://augmentingcognition.com/ltm.html), and find it really powerful.
+
+I commit to doing all of my flashcard reviews every day.
+
+<a href="https://www.beeminder.com/williamj/anki"><img src="https://www.beeminder.com/williamj/anki.png" alt="Anki review progress on Beeminder" width="696" height="453" loading="lazy" referrerpolicy="no-referrer" style="display:block;max-width:100%;height:auto;margin:0 auto 2.5rem"></a>
 
 <hr style="border:0;border-top:1px solid var(--line);margin:3rem 0 1.25rem">
 
