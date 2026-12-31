@@ -50,7 +50,7 @@ I commit to practicing the saxophone for half an hour every day.
 
 ## Anki
 
-I use [Anki](https://apps.ankiweb.net/), which is flashcard software which does spaced repetition. I first learned about it from [this essay](https://augmentingcognition.com/ltm.html), and find it really powerful.
+I use [Anki](https://apps.ankiweb.net/), which is flashcard software that does spaced repetition. It's really powerful for learning absolutely anything. I first learned about it from [this essay](https://augmentingcognition.com/ltm.html), which I'd recommend.
 
 I commit to doing all of my flashcard reviews every day.
 
