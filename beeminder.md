@@ -12,7 +12,7 @@ The main limitation to Beeminder working better is that it relies on you to be h
 
 ## Writing
 
-I want to do more writing, because of its many benefits, but I'm very resistant to publishing.
+I want to do more writing, because of its [many](https://www.benkuhn.net/writing) [benefits](https://guzey.com/personal/why-have-a-blog), but I'm very resistant to publishing.
 
 I commit to posting one longform article every week. You can find them [here](https://williamjones855708.substack.com/).
 
